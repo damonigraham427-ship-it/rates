@@ -455,7 +455,7 @@
       // Scroll book, no pie (Damoni, Dec 3, 2026). Topic 5 (Timed
       // Recall Trials) is a performance topic: its row opens the
       // trials page instead of a question test.
-      renderTopicBook(es[0], { title: 'Rates', note: 'Rate = count \u00F7 time. One book, six topics. Click a topic to open its test. Mastered = 80%+ correct.', extraRowAfter: 4, extraRow: '<div class=\"tp-row\"><a class=\"tp-row-link\" href=\"trials.html\">5. Timed Recall Trials</a><span class=\"tp-row-count\">5 trials</span></div>' });
+      renderTopicBook(es[0], { title: 'Rates', note: 'Rate = count \u00F7 time. Five question topics plus the timed recall trials. Click a topic to open its test. Mastered = 80%+ correct.', extraRowAfter: 4, extraRow: '<div class=\"tp-row\"><a class=\"tp-row-link\" href=\"trials.html\">5. Timed Recall Trials</a><span class=\"tp-row-count\">5 trials</span></div>' });
       return;
     }
     document.getElementById('tp-title').textContent = (/^\d+$/.test(String(ch)) ? 'Chapter ' + ch : ch) + ' \u2014 Topics';
