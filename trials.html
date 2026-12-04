@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Timed Recall Trials — Rates</title>
+<link rel="stylesheet" href="style.css?v=1">
+<style>
+#stage { min-height: 140px; display: flex; align-items: center; justify-content: center; border: 1px solid #cbd5e1; border-radius: 12px; margin: 12px 0; font-size: 3rem; font-weight: 700; }
+#stage.word { font-size: 2.4rem; }
+.rt-timer { font-size: 1.4rem; font-weight: 700; }
+</style>
+</head>
+<body>
+<main>
+<p><a href="topics.html">&larr; Rates</a></p>
+<h1>Topic 5 — Timed Recall Trials</h1>
+<p class="check-note">Items appear one at a time at a fixed rate. Count them as they go. When the stream ends, enter how many you counted. Exact count = correct.</p>
+<section id="trial-list"></section>
+
+<section id="run-box" hidden>
+<h2 id="run-title"></h2>
+<p class="rt-timer" id="run-timer"></p>
+<div id="stage"></div>
+<p><button id="run-stop" type="button">Stop stream</button></p>
+</section>
+
+<section id="answer-box" hidden>
+<h2 id="answer-title"></h2>
+<p>How many instances did you count?</p>
+<p><input id="answer-input" type="number" min="0" step="1" style="font-size:1.1rem;padding:8px;width:140px">
+<button id="answer-submit" type="button">Submit count</button></p>
+</section>
+
+<section id="result-box" hidden>
+<h2 id="result-title"></h2>
+<p id="result-lines"></p>
+<p><button id="result-back" type="button">Back to trials</button></p>
+</section>
+
+<section>
+<h2>Attempt history</h2>
+<div id="history"></div>
+</section>
+</main>
+<script src="trials.js?v=1"></script>
+<script src="sync.js?v=1"></script>
+</body>
+</html>

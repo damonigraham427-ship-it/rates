@@ -1,0 +1,711 @@
+{
+ "teaching": {
+  "Words Per Minute": "THE FORMULA: rate = count ÷ time. For words per minute, time is measured in minutes.\nCONVERSIONS: 30 seconds = 0.5 minutes; 90 seconds = 1.5 minutes; 45 seconds = 0.75 minutes. Seconds ÷ 60 = minutes.\nWORKED EXAMPLE: 90 words in 30 seconds → 90 ÷ 0.5 = 180 WPM.",
+  "Words Per Second & Conversions": "THE FORMULA: rate = count ÷ time, in whichever unit the question asks for.\nCONVERSIONS: WPM ÷ 60 = words per second. Words per second × 60 = WPM. Compare two rates only after converting both to the SAME unit.\nROUNDING RULE: when a rate is not a whole number, this exam rounds to 2 decimal places.\nWORKED EXAMPLE: 180 WPM ÷ 60 = 3 words per second.",
+  "Rate of Instances (Video)": "THE FORMULA: instance rate = instances ÷ video length. Per minute and per second are the same rate in different units: per-minute ÷ 60 = per-second.\nWORKED EXAMPLE: 288 cuts in 24 minutes → 288 ÷ 24 = 12 per minute; 12 ÷ 60 = 0.2 per second. Expected instances in a sub-length = rate × that length.",
+  "The Rate Triangle": "THE TRIANGLE: rate = count ÷ time; count = rate × time; time = count ÷ rate. Given any two corners, the third follows.\nWORKED EXAMPLE: rate 150 WPM for 4 minutes → count = 150 × 4 = 600 words. And 600 words at 150 WPM → time = 600 ÷ 150 = 4 minutes.",
+  "Applied Rates": "APPLIED RATES: the same triangle, on real performances. A fluency trial’s valid words in 60 seconds is a rate: words ÷ 60 = words per second; the count itself is the words-per-minute figure.\nROUNDING RULE: rates that are not whole are rounded to 2 decimal places.\nWORKED EXAMPLE: 17 valid words in 60 seconds → 17 ÷ 60 ≈ 0.28 words per second = 17 WPM."
+ },
+ "questions": [
+  {
+   "question": "A speaker says 150 words in 60 seconds. What is the speaking rate in words per minute?",
+   "choices": [
+    "150 WPM",
+    "90 WPM",
+    "2.5 WPM",
+    "300 WPM"
+   ],
+   "answer": 0,
+   "explanation": "60 seconds is 1 minute, so the count IS the rate: 150 words ÷ 1 minute = 150 WPM.",
+   "source": "Rates — rate = count ÷ time",
+   "topic": "Words Per Minute",
+   "topic_n": 1
+  },
+  {
+   "question": "A speaker says 90 words in 30 seconds. What is the rate in words per minute?",
+   "choices": [
+    "90 WPM",
+    "120 WPM",
+    "180 WPM",
+    "45 WPM"
+   ],
+   "answer": 2,
+   "explanation": "30 seconds is half a minute. 90 ÷ 0.5 = 180 WPM. (Same answer as doubling the count: 90 × 2.)",
+   "source": "Rates — rate = count ÷ time",
+   "topic": "Words Per Minute",
+   "topic_n": 1
+  },
+  {
+   "question": "You read a 240-word passage in 2 minutes. What is your reading rate?",
+   "choices": [
+    "240 WPM",
+    "120 WPM",
+    "480 WPM",
+    "80 WPM"
+   ],
+   "answer": 1,
+   "explanation": "Rate = words ÷ time = 240 ÷ 2 = 120 WPM.",
+   "source": "Rates — rate = count ÷ time",
+   "topic": "Words Per Minute",
+   "topic_n": 1
+  },
+  {
+   "question": "You read 300 words in 90 seconds. What is your reading rate in WPM?",
+   "choices": [
+    "300 WPM",
+    "150 WPM",
+    "200 WPM",
+    "450 WPM"
+   ],
+   "answer": 2,
+   "explanation": "90 seconds = 1.5 minutes. 300 ÷ 1.5 = 200 WPM.",
+   "source": "Rates — rate = count ÷ time",
+   "topic": "Words Per Minute",
+   "topic_n": 1
+  },
+  {
+   "question": "Speaker A says 130 words in 60 seconds. Speaker B says 75 words in 30 seconds. Who is faster?",
+   "choices": [
+    "Speaker A",
+    "Speaker B",
+    "They are equal",
+    "It cannot be compared"
+   ],
+   "answer": 1,
+   "explanation": "Convert both to WPM: A = 130 ÷ 1 = 130 WPM. B = 75 ÷ 0.5 = 150 WPM. B is faster, even though B said fewer words — the time was shorter.",
+   "source": "Rates — rate = count ÷ time",
+   "topic": "Words Per Minute",
+   "topic_n": 1
+  },
+  {
+   "question": "A narrator reads 420 words in 3 minutes. Rate?",
+   "choices": [
+    "420 WPM",
+    "210 WPM",
+    "140 WPM",
+    "126 WPM"
+   ],
+   "answer": 2,
+   "explanation": "420 ÷ 3 = 140 WPM.",
+   "source": "Rates — rate = count ÷ time",
+   "topic": "Words Per Minute",
+   "topic_n": 1
+  },
+  {
+   "question": "You read 180 words in 45 seconds. What is your rate in WPM?",
+   "choices": [
+    "180 WPM",
+    "240 WPM",
+    "135 WPM",
+    "90 WPM"
+   ],
+   "answer": 1,
+   "explanation": "45 seconds = 0.75 minutes. 180 ÷ 0.75 = 240 WPM.",
+   "source": "Rates — rate = count ÷ time",
+   "topic": "Words Per Minute",
+   "topic_n": 1
+  },
+  {
+   "question": "A teacher reads aloud at 160 WPM. How many words does she read in 30 seconds?",
+   "choices": [
+    "160 words",
+    "320 words",
+    "80 words",
+    "53 words"
+   ],
+   "answer": 2,
+   "explanation": "Count = rate × time = 160 × 0.5 minutes = 80 words.",
+   "source": "Rates — rate = count ÷ time",
+   "topic": "Words Per Minute",
+   "topic_n": 1
+  },
+  {
+   "question": "Two readers: Ana reads 200 words in 80 seconds; Ben reads 200 words in 100 seconds. Who reads faster, and by how much?",
+   "choices": [
+    "Ana, by 30 WPM",
+    "Ben, by 30 WPM",
+    "Ana, by 50 WPM",
+    "They are equal"
+   ],
+   "answer": 0,
+   "explanation": "Ana: 200 ÷ (80/60) = 150 WPM. Ben: 200 ÷ (100/60) = 120 WPM. Ana is faster by 150 − 120 = 30 WPM.",
+   "source": "Rates — rate = count ÷ time",
+   "topic": "Words Per Minute",
+   "topic_n": 1
+  },
+  {
+   "question": "A speech contains 900 words and takes 6 minutes to deliver. The delivery rate is:",
+   "choices": [
+    "900 WPM",
+    "150 WPM",
+    "100 WPM",
+    "540 WPM"
+   ],
+   "answer": 1,
+   "explanation": "900 ÷ 6 = 150 WPM.",
+   "source": "Rates — rate = count ÷ time",
+   "topic": "Words Per Minute",
+   "topic_n": 1
+  },
+  {
+   "question": "Convert 180 WPM to words per second.",
+   "choices": [
+    "3 words per second",
+    "30 words per second",
+    "180 words per second",
+    "0.33 words per second"
+   ],
+   "answer": 0,
+   "explanation": "Divide by 60: 180 ÷ 60 = 3 words per second.",
+   "source": "Rates — rate = count ÷ time",
+   "topic": "Words Per Second & Conversions",
+   "topic_n": 2
+  },
+  {
+   "question": "Convert 2.5 words per second to WPM.",
+   "choices": [
+    "150 WPM",
+    "25 WPM",
+    "250 WPM",
+    "90 WPM"
+   ],
+   "answer": 0,
+   "explanation": "Multiply by 60: 2.5 × 60 = 150 WPM.",
+   "source": "Rates — rate = count ÷ time",
+   "topic": "Words Per Second & Conversions",
+   "topic_n": 2
+  },
+  {
+   "question": "In a burst, you say 12 words in 4 seconds. What is the rate in words per second, and in WPM?",
+   "choices": [
+    "3 per second = 180 WPM",
+    "4 per second = 240 WPM",
+    "0.33 per second = 20 WPM",
+    "3 per second = 90 WPM"
+   ],
+   "answer": 0,
+   "explanation": "12 ÷ 4 = 3 words per second. 3 × 60 = 180 WPM.",
+   "source": "Rates — rate = count ÷ time",
+   "topic": "Words Per Second & Conversions",
+   "topic_n": 2
+  },
+  {
+   "question": "Which is faster: 240 WPM, or 5 words per second?",
+   "choices": [
+    "240 WPM",
+    "5 words per second",
+    "They are equal",
+    "Neither can be converted"
+   ],
+   "answer": 1,
+   "explanation": "Convert to the same unit: 5 words per second × 60 = 300 WPM, which beats 240 WPM.",
+   "source": "Rates — rate = count ÷ time",
+   "topic": "Words Per Second & Conversions",
+   "topic_n": 2
+  },
+  {
+   "question": "Convert 90 WPM to words per second.",
+   "choices": [
+    "1.5 words per second",
+    "15 words per second",
+    "0.67 words per second",
+    "9 words per second"
+   ],
+   "answer": 0,
+   "explanation": "90 ÷ 60 = 1.5 words per second.",
+   "source": "Rates — rate = count ÷ time",
+   "topic": "Words Per Second & Conversions",
+   "topic_n": 2
+  },
+  {
+   "question": "A metronome-like drill flashes 40 words in 20 seconds. Rate in words per second?",
+   "choices": [
+    "0.5 per second",
+    "2 per second",
+    "20 per second",
+    "800 per second"
+   ],
+   "answer": 1,
+   "explanation": "40 ÷ 20 = 2 words per second.",
+   "source": "Rates — rate = count ÷ time",
+   "topic": "Words Per Second & Conversions",
+   "topic_n": 2
+  },
+  {
+   "question": "Which rate equals 120 WPM?",
+   "choices": [
+    "1 word per second",
+    "2 words per second",
+    "12 words per second",
+    "0.5 words per second"
+   ],
+   "answer": 1,
+   "explanation": "120 ÷ 60 = 2 words per second.",
+   "source": "Rates — rate = count ÷ time",
+   "topic": "Words Per Second & Conversions",
+   "topic_n": 2
+  },
+  {
+   "question": "You type 30 words in 15 seconds. Your rate in WPM is:",
+   "choices": [
+    "30 WPM",
+    "60 WPM",
+    "120 WPM",
+    "450 WPM"
+   ],
+   "answer": 2,
+   "explanation": "30 ÷ 15 = 2 words per second; 2 × 60 = 120 WPM.",
+   "source": "Rates — rate = count ÷ time",
+   "topic": "Words Per Second & Conversions",
+   "topic_n": 2
+  },
+  {
+   "question": "Which is slower: 1 word per second, or 75 WPM?",
+   "choices": [
+    "1 word per second",
+    "75 WPM",
+    "They are equal",
+    "It cannot be compared"
+   ],
+   "answer": 0,
+   "explanation": "1 word per second = 60 WPM, which is slower than 75 WPM.",
+   "source": "Rates — rate = count ÷ time",
+   "topic": "Words Per Second & Conversions",
+   "topic_n": 2
+  },
+  {
+   "question": "Convert 4 words per second to WPM, then halve it. The result is:",
+   "choices": [
+    "240 WPM",
+    "120 WPM",
+    "480 WPM",
+    "60 WPM"
+   ],
+   "answer": 1,
+   "explanation": "4 × 60 = 240 WPM; half of 240 = 120 WPM.",
+   "source": "Rates — rate = count ÷ time",
+   "topic": "Words Per Second & Conversions",
+   "topic_n": 2
+  },
+  {
+   "question": "A 24-minute video contains 288 scene cuts. What is the rate of cuts per minute?",
+   "choices": [
+    "12 per minute",
+    "24 per minute",
+    "288 per minute",
+    "6 per minute"
+   ],
+   "answer": 0,
+   "explanation": "288 ÷ 24 = 12 cuts per minute.",
+   "source": "Rates — rate = count ÷ time",
+   "topic": "Rate of Instances (Video)",
+   "topic_n": 3
+  },
+  {
+   "question": "The same video (288 cuts in 24 minutes): what is the rate of cuts per second?",
+   "choices": [
+    "12 per second",
+    "0.2 per second",
+    "2 per second",
+    "0.5 per second"
+   ],
+   "answer": 1,
+   "explanation": "12 per minute ÷ 60 = 0.2 cuts per second.",
+   "source": "Rates — rate = count ÷ time",
+   "topic": "Rate of Instances (Video)",
+   "topic_n": 3
+  },
+  {
+   "question": "A 90-second clip contains 45 siren sounds. Instances per second?",
+   "choices": [
+    "45 per second",
+    "2 per second",
+    "0.5 per second",
+    "1.5 per second"
+   ],
+   "answer": 2,
+   "explanation": "45 ÷ 90 = 0.5 instances per second.",
+   "source": "Rates — rate = count ÷ time",
+   "topic": "Rate of Instances (Video)",
+   "topic_n": 3
+  },
+  {
+   "question": "That clip’s rate in instances per minute (45 sirens in 90 seconds) is:",
+   "choices": [
+    "45 per minute",
+    "30 per minute",
+    "90 per minute",
+    "20 per minute"
+   ],
+   "answer": 1,
+   "explanation": "0.5 per second × 60 = 30 per minute. (Or: 45 ÷ 1.5 minutes = 30.)",
+   "source": "Rates — rate = count ÷ time",
+   "topic": "Rate of Instances (Video)",
+   "topic_n": 3
+  },
+  {
+   "question": "A video shows a red car 4 times per minute. How many times in a 7-minute stretch at that rate?",
+   "choices": [
+    "11 times",
+    "28 times",
+    "47 times",
+    "3 times"
+   ],
+   "answer": 1,
+   "explanation": "Count = rate × time = 4 × 7 = 28.",
+   "source": "Rates — rate = count ÷ time",
+   "topic": "Rate of Instances (Video)",
+   "topic_n": 3
+  },
+  {
+   "question": "In a 3-minute trailer there are 36 spoken words on screen as text. Words per minute?",
+   "choices": [
+    "36 per minute",
+    "12 per minute",
+    "108 per minute",
+    "3 per minute"
+   ],
+   "answer": 1,
+   "explanation": "36 ÷ 3 = 12 per minute.",
+   "source": "Rates — rate = count ÷ time",
+   "topic": "Rate of Instances (Video)",
+   "topic_n": 3
+  },
+  {
+   "question": "A 10-minute video has a bell sound every 30 seconds, evenly spaced. How many bell instances, and what is the rate per minute?",
+   "choices": [
+    "20 instances, 2 per minute",
+    "10 instances, 1 per minute",
+    "30 instances, 3 per minute",
+    "20 instances, 0.5 per minute"
+   ],
+   "answer": 0,
+   "explanation": "10 minutes = 600 seconds; 600 ÷ 30 = 20 instances. Rate = 20 ÷ 10 = 2 per minute.",
+   "source": "Rates — rate = count ÷ time",
+   "topic": "Rate of Instances (Video)",
+   "topic_n": 3
+  },
+  {
+   "question": "A streamer says \"like\" 150 times in a 30-minute video. Rate per minute and per second?",
+   "choices": [
+    "5 per minute, about 0.08 per second",
+    "150 per minute, 2.5 per second",
+    "5 per minute, 5 per second",
+    "30 per minute, 0.5 per second"
+   ],
+   "answer": 0,
+   "explanation": "150 ÷ 30 = 5 per minute. 5 ÷ 60 ≈ 0.08 per second (rounded to 2 decimal places, per the stated rule).",
+   "source": "Rates — rate = count ÷ time",
+   "topic": "Rate of Instances (Video)",
+   "topic_n": 3
+  },
+  {
+   "question": "Video A: 60 cuts in 5 minutes. Video B: 100 cuts in 10 minutes. Which has the higher cut rate?",
+   "choices": [
+    "Video A",
+    "Video B",
+    "They are equal",
+    "It cannot be compared"
+   ],
+   "answer": 0,
+   "explanation": "A: 60 ÷ 5 = 12 per minute. B: 100 ÷ 10 = 10 per minute. A is higher.",
+   "source": "Rates — rate = count ÷ time",
+   "topic": "Rate of Instances (Video)",
+   "topic_n": 3
+  },
+  {
+   "question": "A 45-second advertisement shows the product 9 times. At that rate, how many showings in 3 minutes?",
+   "choices": [
+    "9",
+    "27",
+    "36",
+    "12"
+   ],
+   "answer": 2,
+   "explanation": "Rate = 9 ÷ 45 = 0.2 per second = 12 per minute. 12 × 3 = 36 showings.",
+   "source": "Rates — rate = count ÷ time",
+   "topic": "Rate of Instances (Video)",
+   "topic_n": 3
+  },
+  {
+   "question": "Rate 150 WPM, time 4 minutes. Count?",
+   "choices": [
+    "600 words",
+    "150 words",
+    "37.5 words",
+    "450 words"
+   ],
+   "answer": 0,
+   "explanation": "Count = rate × time = 150 × 4 = 600.",
+   "source": "Rates — rate = count ÷ time",
+   "topic": "The Rate Triangle",
+   "topic_n": 4
+  },
+  {
+   "question": "Count 600 words, rate 150 WPM. Time?",
+   "choices": [
+    "4 minutes",
+    "6 minutes",
+    "2.5 minutes",
+    "40 minutes"
+   ],
+   "answer": 0,
+   "explanation": "Time = count ÷ rate = 600 ÷ 150 = 4 minutes.",
+   "source": "Rates — rate = count ÷ time",
+   "topic": "The Rate Triangle",
+   "topic_n": 4
+  },
+  {
+   "question": "Count 600 words, time 4 minutes. Rate?",
+   "choices": [
+    "150 WPM",
+    "240 WPM",
+    "100 WPM",
+    "60 WPM"
+   ],
+   "answer": 0,
+   "explanation": "Rate = count ÷ time = 600 ÷ 4 = 150 WPM.",
+   "source": "Rates — rate = count ÷ time",
+   "topic": "The Rate Triangle",
+   "topic_n": 4
+  },
+  {
+   "question": "A machine stamps 8 parts per second. How many parts in 45 seconds?",
+   "choices": [
+    "53 parts",
+    "360 parts",
+    "180 parts",
+    "5.6 parts"
+   ],
+   "answer": 1,
+   "explanation": "8 × 45 = 360 parts.",
+   "source": "Rates — rate = count ÷ time",
+   "topic": "The Rate Triangle",
+   "topic_n": 4
+  },
+  {
+   "question": "At 8 parts per second, how long to stamp 360 parts?",
+   "choices": [
+    "45 seconds",
+    "8 seconds",
+    "360 seconds",
+    "2,880 seconds"
+   ],
+   "answer": 0,
+   "explanation": "360 ÷ 8 = 45 seconds.",
+   "source": "Rates — rate = count ÷ time",
+   "topic": "The Rate Triangle",
+   "topic_n": 4
+  },
+  {
+   "question": "A faucet drips 90 times in 15 minutes. Rate per minute?",
+   "choices": [
+    "90 per minute",
+    "6 per minute",
+    "15 per minute",
+    "1,350 per minute"
+   ],
+   "answer": 1,
+   "explanation": "90 ÷ 15 = 6 per minute.",
+   "source": "Rates — rate = count ÷ time",
+   "topic": "The Rate Triangle",
+   "topic_n": 4
+  },
+  {
+   "question": "At 6 drips per minute, how many drips in 2.5 hours?",
+   "choices": [
+    "15 drips",
+    "150 drips",
+    "900 drips",
+    "360 drips"
+   ],
+   "answer": 2,
+   "explanation": "2.5 hours = 150 minutes. 6 × 150 = 900 drips.",
+   "source": "Rates — rate = count ÷ time",
+   "topic": "The Rate Triangle",
+   "topic_n": 4
+  },
+  {
+   "question": "You must read 1,200 words at 200 WPM. How long?",
+   "choices": [
+    "6 minutes",
+    "12 minutes",
+    "2 minutes",
+    "24 minutes"
+   ],
+   "answer": 0,
+   "explanation": "1,200 ÷ 200 = 6 minutes.",
+   "source": "Rates — rate = count ÷ time",
+   "topic": "The Rate Triangle",
+   "topic_n": 4
+  },
+  {
+   "question": "A counter clicks 240 times in 2 minutes. What is the rate per second?",
+   "choices": [
+    "240 per second",
+    "2 per second",
+    "4 per second",
+    "120 per second"
+   ],
+   "answer": 1,
+   "explanation": "240 ÷ 2 = 120 per minute; 120 ÷ 60 = 2 per second.",
+   "source": "Rates — rate = count ÷ time",
+   "topic": "The Rate Triangle",
+   "topic_n": 4
+  },
+  {
+   "question": "Given rate 0.5 instances per second and time 90 seconds, the count is:",
+   "choices": [
+    "45 instances",
+    "180 instances",
+    "0.5 instances",
+    "90 instances"
+   ],
+   "answer": 0,
+   "explanation": "0.5 × 90 = 45.",
+   "source": "Rates — rate = count ÷ time",
+   "topic": "The Rate Triangle",
+   "topic_n": 4
+  },
+  {
+   "question": "Your verbal fluency trial: 17 valid words in 60 seconds. Your rate in words per second is:",
+   "choices": [
+    "17 per second",
+    "about 0.28 per second",
+    "about 1.02 per second",
+    "0.17 per second"
+   ],
+   "answer": 1,
+   "explanation": "17 ÷ 60 ≈ 0.28 words per second (rounded to 2 decimal places). The same performance is 17 words per minute.",
+   "source": "Rates — rate = count ÷ time",
+   "topic": "Applied Rates",
+   "topic_n": 6
+  },
+  {
+   "question": "A fluency trial produced 23 valid words in 60 seconds. Which is the higher rate: that, or a speaker at 25 WPM?",
+   "choices": [
+    "The fluency trial (23 WPM)",
+    "The speaker at 25 WPM",
+    "They are equal",
+    "Fluency cannot be a rate"
+   ],
+   "answer": 1,
+   "explanation": "23 words in 60 seconds = 23 WPM, which is below 25 WPM.",
+   "source": "Rates — rate = count ÷ time",
+   "topic": "Applied Rates",
+   "topic_n": 6
+  },
+  {
+   "question": "You type 480 words in 8 minutes. Typing rate?",
+   "choices": [
+    "480 WPM",
+    "60 WPM",
+    "80 WPM",
+    "40 WPM"
+   ],
+   "answer": 1,
+   "explanation": "480 ÷ 8 = 60 WPM.",
+   "source": "Rates — rate = count ÷ time",
+   "topic": "Applied Rates",
+   "topic_n": 6
+  },
+  {
+   "question": "In a described clip, a narrator speaks 260 words in 2 minutes, while captions show 90 words in 1 minute. Which channel carries words faster?",
+   "choices": [
+    "The narrator",
+    "The captions",
+    "They are equal",
+    "It cannot be compared"
+   ],
+   "answer": 0,
+   "explanation": "Narrator: 260 ÷ 2 = 130 WPM. Captions: 90 ÷ 1 = 90 WPM. The narrator is faster.",
+   "source": "Rates — rate = count ÷ time",
+   "topic": "Applied Rates",
+   "topic_n": 6
+  },
+  {
+   "question": "Performance A: 40 words in 20 seconds. Performance B: 100 words in 60 seconds. Higher rate?",
+   "choices": [
+    "Performance A",
+    "Performance B",
+    "They are equal",
+    "It cannot be compared"
+   ],
+   "answer": 0,
+   "explanation": "A: 40 ÷ 20 = 2 per second = 120 WPM. B: 100 ÷ 60 ≈ 1.67 per second = 100 WPM. A is higher.",
+   "source": "Rates — rate = count ÷ time",
+   "topic": "Applied Rates",
+   "topic_n": 6
+  },
+  {
+   "question": "Your fluency rate is 0.5 words per second. At that rate, how many words in a 90-second trial?",
+   "choices": [
+    "45 words",
+    "90 words",
+    "30 words",
+    "180 words"
+   ],
+   "answer": 0,
+   "explanation": "0.5 × 90 = 45 words.",
+   "source": "Rates — rate = count ÷ time",
+   "topic": "Applied Rates",
+   "topic_n": 6
+  },
+  {
+   "question": "A podcaster speaks at 170 WPM. How many words in a 30-minute episode, at that rate throughout?",
+   "choices": [
+    "510 words",
+    "5,100 words",
+    "1,700 words",
+    "3,400 words"
+   ],
+   "answer": 1,
+   "explanation": "170 × 30 = 5,100 words.",
+   "source": "Rates — rate = count ÷ time",
+   "topic": "Applied Rates",
+   "topic_n": 6
+  },
+  {
+   "question": "Reader A: 350 words in 2 minutes 30 seconds. Reader B: 160 WPM. Higher rate?",
+   "choices": [
+    "Reader A",
+    "Reader B",
+    "They are equal",
+    "It cannot be compared"
+   ],
+   "answer": 1,
+   "explanation": "2 minutes 30 seconds = 2.5 minutes. A: 350 ÷ 2.5 = 140 WPM, below B’s 160 WPM.",
+   "source": "Rates — rate = count ÷ time",
+   "topic": "Applied Rates",
+   "topic_n": 6
+  },
+  {
+   "question": "A video essay speaks 1,800 words in 12 minutes. Its rate in words per second is:",
+   "choices": [
+    "150 per second",
+    "2.5 per second",
+    "15 per second",
+    "0.4 per second"
+   ],
+   "answer": 1,
+   "explanation": "1,800 ÷ 12 = 150 WPM; 150 ÷ 60 = 2.5 words per second.",
+   "source": "Rates — rate = count ÷ time",
+   "topic": "Applied Rates",
+   "topic_n": 6
+  },
+  {
+   "question": "You counted 54 scene cuts in the first 6 minutes of a film. At that rate, expected cuts in the full 120-minute film?",
+   "choices": [
+    "324 cuts",
+    "540 cuts",
+    "1,080 cuts",
+    "648 cuts"
+   ],
+   "answer": 2,
+   "explanation": "Rate = 54 ÷ 6 = 9 per minute. 9 × 120 = 1,080 cuts.",
+   "source": "Rates — rate = count ÷ time",
+   "topic": "Applied Rates",
+   "topic_n": 6
+  }
+ ]
+}
