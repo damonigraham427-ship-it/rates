@@ -27,10 +27,12 @@
   }
 
   function renderList() {
-    $('trial-list').innerHTML = TRIALS.map(function (t) {
-      return '<div class="nav-card" style="display:block;margin:8px 0;padding:12px"><b>' + esc(t.label) + '</b>' +
-        '<p><button type="button" data-trial="' + t.id + '">Start trial</button></p></div>';
-    }).join('');
+    $('trial-list').innerHTML = '<div class="tp-book">' + TRIALS.map(function (t) {
+      var perSec = t.trueCount / t.seconds;
+      return '<button type="button" class="tp-row" data-trial="' + t.id + '" style="cursor:pointer">' +
+        '<span style="flex:1;font-weight:600">' + esc(t.label) + '</span>' +
+        '<span class="tp-row-count">' + t.trueCount + ' items \u00B7 ' + perSec + '/s</span></button>';
+    }).join('') + '</div>';
     $('trial-list').querySelectorAll('button[data-trial]').forEach(function (b) {
       b.addEventListener('click', function () { start(+b.getAttribute('data-trial')); });
     });

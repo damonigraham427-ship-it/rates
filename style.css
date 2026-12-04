@@ -139,3 +139,11 @@ button.choice.wrong { background: #fee2e2; border-color: #dc2626; }
 .cl-done { text-decoration: line-through; color: #64748b; }
 .cl-empty { color: #64748b; }
 .cl-add { display: flex; gap: 0.5em; margin-top: 0.6em; }
+
+/* Scroll book rows (Damoni, Dec 3, 2026) */
+.tp-book { display: flex; flex-direction: column; gap: 6px; margin: 10px 0; }
+.tp-row { display: flex; align-items: center; gap: 8px; width: 100%; text-align: left; padding: 9px 10px; border: 1px solid #cbd5e1; border-radius: 10px; background: #fff; font-size: 15px; }
+.tp-row-link { flex: 1; font-weight: 600; color: inherit; text-decoration: none; }
+.tp-row-count { color: #334155; white-space: nowrap; }
+.tp-detail-counts { margin: 0.2rem 0; font-weight: 600; }
+

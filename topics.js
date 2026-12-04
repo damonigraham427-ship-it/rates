@@ -360,7 +360,104 @@
     });
   }
 
+
+  // Scroll book (Damoni, Dec 3, 2026 — "No more pies, use the scroll
+  // book"): this chapter renders as a Baseline-style book — compact
+  // one-line topic rows with percentages from attempts; a row opens
+  // its test. No pie. Status = newest attempt by timestamp, topic
+  // runs and full runs both count, with the lastAttempts rescue —
+  // the same rules as the NREMT Baseline book.
+  function bookHist() {
+    var h = {};
+    try { h = JSON.parse(localStorage.getItem('examHistory') || '{}'); } catch (e) { h = {}; }
+    Object.keys(h || {}).forEach(function (k) {
+      (h[k] || []).forEach(function (a) { if (a && typeof a.ts === 'number') a.ts = new Date(a.ts).toISOString(); });
+    });
+    try {
+      var la = JSON.parse(localStorage.getItem('lastAttempts') || '[]');
+      (la || []).forEach(function (r) {
+        if (!r || !r.key || !r.ts) return;
+        var a = {}; Object.keys(r).forEach(function (k) { if (k !== 'key') a[k] = r[k]; });
+        var arr = h[r.key] || (h[r.key] = []);
+        if (!arr.some(function (x) { return x && x.ts === a.ts; })) arr.push(a);
+      });
+    } catch (e) { /* no rescue copy */ }
+    return h;
+  }
+  function bookStatusFor(hist, file, questions) {
+    var byTopicQ = {};
+    questions.forEach(function (q) { if (q.topic) (byTopicQ[q.topic] || (byTopicQ[q.topic] = [])).push(q); });
+    var out = {};
+    function newest(arr) {
+      var best = null, bestTs = -1;
+      (arr || []).forEach(function (a) { if (!a) return; var ts = Date.parse(a.ts || '') || 0; if (ts >= bestTs) { bestTs = ts; best = a; } });
+      return best;
+    }
+    function consider(topic, attempt, runQuestions) {
+      if (!attempt) return;
+      var missed = {};
+      (attempt.missed || []).forEach(function (m) { missed[m.question] = true; });
+      var n = 0, correct = 0;
+      runQuestions.forEach(function (q) { n++; if (!missed[q.question]) correct++; });
+      if (!n) return;
+      var ts = Date.parse(attempt.ts || '') || 0;
+      if (!out[topic] || ts >= out[topic].ts) out[topic] = { n: n, correct: correct, ts: ts };
+    }
+    var latestSet = newest(hist[file] || []);
+    Object.keys(byTopicQ).forEach(function (topic) {
+      consider(topic, latestSet, byTopicQ[topic]);
+      consider(topic, newest(hist[file + '#topic:' + topic] || []), byTopicQ[topic]);
+    });
+    return out;
+  }
+  function renderTopicBook(entry, opts) {
+    document.getElementById('tp-title').textContent = opts.title;
+    document.getElementById('tp-note').textContent = opts.note;
+    var main = document.getElementById('tp-main');
+    main.hidden = false;
+    var piebox = main.querySelector('.tp-piebox');
+    if (piebox) piebox.hidden = true;
+    var detail = document.getElementById('tp-detail');
+    if (detail) detail.innerHTML = '';
+    fetch(entry.file, { cache: 'no-store' }).then(function (r) { return r.json(); }).then(function (d) {
+      var questions = d.questions || [];
+      var hist = bookHist();
+      var per = bookStatusFor(hist, entry.file, questions);
+      var byTopic = {}, order = [];
+      questions.forEach(function (q) {
+        if (!q.topic) return;
+        if (!byTopic[q.topic]) { byTopic[q.topic] = { topic: q.topic, n: q.topic_n || 0, questions: [] }; order.push(byTopic[q.topic]); }
+        byTopic[q.topic].questions.push(q);
+      });
+      order.sort(function (a, b) { return a.n - b.n; });
+      var mastered = 0, totalQ = 0;
+      var rows = order.map(function (t, i) {
+        var s = per[t.topic];
+        var correctN = s ? s.correct : 0;
+        var pct = s ? Math.round(100 * s.correct / s.n) : 0;
+        if (s && (s.correct / s.n) >= 0.8) mastered++;
+        totalQ += t.questions.length;
+        var rowHtml = '<div class="tp-row"><a class="tp-row-link" href="exam.html?exam=' + encodeURIComponent(entry.file) + '&topic=' + encodeURIComponent(t.topic) + '">' + (t.n || (i + 1)) + '. ' + t.topic + '</a><span class="tp-row-count">' + correctN + ' of ' + t.questions.length + ' \u00B7 ' + pct + '%</span></div>';
+        if (opts.extraRowAfter && t.n === opts.extraRowAfter) rowHtml += opts.extraRow || '';
+        return rowHtml;
+      });
+      var box = document.createElement('div');
+      box.className = 'tp-book';
+      box.innerHTML = '<p class="tp-detail-counts">' + mastered + ' of ' + order.length + ' topics mastered \u00B7 ' + totalQ + ' questions</p>' + rows.join('') + (opts.extraRowAfter ? '' : (opts.extraRow || ''));
+      main.appendChild(box);
+    }).catch(function () {
+      if (detail) detail.textContent = 'Could not load the book.';
+    });
+  }
+
   function renderChapter(es, ch, macro) {
+    if (String(ch) === 'Rates') {
+      // Scroll book, no pie (Damoni, Dec 3, 2026). Topic 5 (Timed
+      // Recall Trials) is a performance topic: its row opens the
+      // trials page instead of a question test.
+      renderTopicBook(es[0], { title: 'Rates', note: 'Rate = count \u00F7 time. One book, six topics. Click a topic to open its test. Mastered = 80%+ correct.', extraRowAfter: 4, extraRow: '<div class=\"tp-row\"><a class=\"tp-row-link\" href=\"trials.html\">5. Timed Recall Trials</a><span class=\"tp-row-count\">5 trials</span></div>' });
+      return;
+    }
     document.getElementById('tp-title').textContent = (/^\d+$/.test(String(ch)) ? 'Chapter ' + ch : ch) + ' \u2014 Topics';
     document.getElementById('tp-note').textContent = 'Status from your latest attempt on each topic \u2014 a topic run or a full set run, whichever is newer. Mastered = 80%+ correct. The % is your mastered share. A set\u2019s panel has a \u201CDone with this slice\u201D button: it marks the whole set complete, and it stands until you tap it again.';
     document.getElementById('tp-main').hidden = false;
