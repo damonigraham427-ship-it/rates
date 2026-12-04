@@ -63,7 +63,7 @@
 
   fetch('index.json', { cache: 'no-store' }).then(function (r) { return r.json(); }).then(function (idx) {
     var allNremt = (idx.exams || []).filter(function (e) { return e.category === 'Rates'; });
-    var entries = allNremt.filter(function (e) { return e.pie; });
+    var entries = allNremt; // scroll book form: no pie filter (Dec 4, 2026 fix — the pie flag is gone from the entry, and the book branch renders the chapter)
     var chapters = [];
     entries.forEach(function (e) { if (chapters.indexOf(e.chapter) === -1) chapters.push(e.chapter); });
     chapters.sort(function (a, b) { return a - b; });

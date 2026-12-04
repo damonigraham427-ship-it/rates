@@ -31,7 +31,7 @@
       var perSec = t.trueCount / t.seconds;
       return '<button type="button" class="tp-row" data-trial="' + t.id + '" style="cursor:pointer">' +
         '<span style="flex:1;font-weight:600">' + esc(t.label) + '</span>' +
-        '<span class="tp-row-count">' + t.trueCount + ' items \u00B7 ' + perSec + '/s</span></button>';
+        '<span class="tp-row-count">' + t.trueCount + ' items \u00B7 ' + (Math.round(perSec * 100) / 100) + '/s</span></button>';
     }).join('') + '</div>';
     $('trial-list').querySelectorAll('button[data-trial]').forEach(function (b) {
       b.addEventListener('click', function () { start(+b.getAttribute('data-trial')); });
